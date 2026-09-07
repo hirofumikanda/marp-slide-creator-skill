@@ -126,6 +126,7 @@ style: |
 | `gaia` | グリーンアクセント・モダン | テック系・スタートアップ・カジュアル |
 | `uncover` | ダーク・インパクト重視 | カンファレンス・基調講演 |
 | `modern_teal` | カスタムCSS・ネイビー×ティール | 社内発表・勉強会・テック系登壇（[テンプレート参照](./assets/template_modern_teal.md)）|
+| `seminar_orange` | カスタムCSS・白背景／オレンジ枠・ネイビー見出し・下部ブルーバー | 勉強会・LT・カジュアル登壇（[テンプレート参照](./assets/template_seminar_orange.md)）|
 
 ---
 
@@ -144,6 +145,8 @@ style: |
 - [Marpスライドテンプレート](./assets/template.md) — 完成形の雛形（defaultテーマ）
 - [Modern Tealテンプレート](./assets/template_modern_teal.md) — ネイビー×ティール、社内発表・勉強会向け
 - [Modern Teal コンポーネントリファレンス](./references/modern_teal_components.md) — HTMLコンポーネント・スライドクラス・カラーパレット一覧
+- [Seminar Orangeテンプレート](./assets/template_seminar_orange.md) — 白背景／オレンジ枠・ネイビー見出し・下部ブルーバー、勉強会・LT向け
+- [Seminar Orange コンポーネントリファレンス](./references/seminar_orange_components.md) — スライドクラス（lead / agenda / section）・bannerバー・カラーパレット一覧
 - [研究発表テンプレート](./assets/template_research.md) — 学術発表向け（gaia テーマ、カラー背景）
 - [研究発表テンプレート（白背景）](./assets/template_research_white.md) — 学術発表向け（gaia テーマ、メインスライド白背景）
 - [ビジネス提案テンプレート](./assets/template_business.md) — 提案・報告向け

@@ -13,11 +13,13 @@ AIエージェント向けの Marp スライド作成スキルです。
         ├── assets/              # Marpスライドテンプレート
         │   ├── template.md                  # 汎用テンプレート（defaultテーマ）
         │   ├── template_modern_teal.md      # Modern Tealスタイル（社内発表・勉強会向け）
+        │   ├── template_seminar_orange.md   # Seminar Orangeスタイル（白背景・オレンジ枠、勉強会・LT向け）
         │   ├── template_research.md         # 研究発表向け（gaiaテーマ・カラー背景）
         │   ├── template_research_white.md   # 研究発表向け（gaiaテーマ・白背景）
         │   └── template_business.md         # ビジネス提案・報告向け
         └── references/          # 詳細リファレンス
-            └── modern_teal_components.md    # Modern TealのHTMLコンポーネント一覧
+            ├── modern_teal_components.md    # Modern TealのHTMLコンポーネント一覧
+            └── seminar_orange_components.md # Seminar Orangeのスライドクラス・コンポーネント一覧
 ```
 
 ## スキル一覧
@@ -28,7 +30,7 @@ AIエージェント向けの Marp スライド作成スキルです。
 
 **主な機能**:
 - 要旨の形式（研究発表 / ビジネス提案 / チュートリアル）を自動判定し、適切な構成を設計
-- 5種類のテンプレートから目的に応じて選択
+- 6種類のテンプレートから目的に応じて選択
 - Marpディレクティブ（frontmatter・ローカルディレクティブ）のクイックリファレンス付き
 - 生成後の品質チェックリスト内蔵
 
