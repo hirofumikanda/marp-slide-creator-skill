@@ -28,7 +28,6 @@ style: |
     padding: 76px 64px 68px 64px;
     font-size: 24px;
     line-height: 1.6;
-    border-bottom: 5px solid var(--teal);
   }
 
   /* 全スライド共通：下端のティールライン（section border）＋左端のネイビーインジケータ */
@@ -149,7 +148,6 @@ style: |
     display: flex;
     flex-direction: column;
   }
-  section.lead { border-bottom: none; }
   section.lead::before { display: none; }
   section.lead header {
     color: var(--navy);
@@ -233,12 +231,12 @@ style: |
 ---
 
 <!-- _class: lead -->
-<!-- _header: '2026/09/04  AI駆動開発勉強会' -->
+<!-- _header: '発表日 | イベント名' -->
 
 <div class="lead-main">
 
-# Human / Tool / AI の
-# 責務をどう分けるか
+# テーマタイトルを
+# ここに記載
 
 <p class="lead-sub">サブタイトル・キャッチコピー（任意）</p>
 
@@ -249,8 +247,8 @@ style: |
 <div class="avatar">S</div>
 
 <div>
-<p class="lead-role">Webエンジニア(新卒3年目)</p>
-<p class="lead-name">shiyo__</p>
+<p class="lead-role">所属・役割</p>
+<p class="lead-name">発表者名</p>
 </div>
 
 </div>
@@ -260,38 +258,38 @@ style: |
 <!-- _class: agenda -->
 <!-- _header: '01 | アジェンダ' -->
 
-1. **AIという福利厚生が導入された結果**
-2. **福利厚生を相棒に変えるために**
-3. **Human / Tool / AI の責務分け**
+1. **新しい仕組みを導入した結果**
+2. **仕組みを活用するために**
+3. **役割分担の考え方**
 
 ---
 
 <!-- _class: section -->
 <!-- _header: '02 | アジェンダ①' -->
 
-# AIという福利厚生が導入された結果
+# 新しい仕組みを導入した結果
 
 ---
 
-<!-- _header: '02 | AIという福利厚生が導入された結果' -->
+<!-- _header: '02 | 新しい仕組みを導入した結果' -->
 
-# 仕事量と範囲が爆増した
+# 作業量と対応範囲が広がった
 
-<p class="accent">以前 ＝ 自分の経験や領域を少し超えるような仕事 ＋ 予測可能なPRや相談事項</p>
+<p class="accent">導入前 ＝ 経験や担当範囲を少し超える仕事 ＋ 予測可能な依頼や相談</p>
 
 ### メリット
 
-- 個人の経験・領域を超えるタスクもAIを利用することで、挑戦できるようになった。
-- 適切な設計をすれば人が書いていた時よりも速度を上げて対応することができた
+- 経験や担当範囲を超えるタスクにも、仕組みを活用して挑戦できるようになった。
+- 適切に設計すれば、従来よりも短い時間で対応できるようになった。
 
 ### デメリット
 
-**PR レビュー依頼が爆速で大量で大依存が大発生するようになった。**
-**プログラムや事業背景がわかるメンバーがボトルネックになってしまった**
+**成果物の確認依頼が短時間に集中し、対応量が増えた。**
+**背景や判断基準を把握しているメンバーに確認が集中した。**
 
 <div class="banner">
 
-環境を整えていないのに、AI駆動開発したもんだから僕は毎日レビュー地獄
+運用の準備が不十分なまま導入したため、確認作業が集中した
 
 </div>
 
@@ -370,8 +368,8 @@ style: |
 <div class="avatar">S</div>
 
 <div>
-<p class="lead-role">Webエンジニア(新卒3年目)</p>
-<p class="lead-name">shiyo__ | email@example.com</p>
+<p class="lead-role">所属・役割</p>
+<p class="lead-name">発表者名</p>
 </div>
 
 </div>
